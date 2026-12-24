@@ -26,7 +26,7 @@ def split_data(data: pd.DataFrame,test_size:float) -> tuple[pd.DataFrame, pd.Dat
 
 def save_data(data:pd.DataFrame, path:str):
     try:
-         data.to_csv(path)
+         data.to_csv(path, index=False)
     except Exception as e:
                 print(f"Error in saving data:{e}")
           

@@ -1,9 +1,9 @@
 {
     "metrics": {
-        "f1-score": 0.7497168742921857,
-        "acc-score": 0.8314263920671243,
-        "recall-score": 0.6528599605522682,
-        "prec-score": 0.8803191489361702
+        "f1-score": 0.46037735849056605,
+        "acc-score": 0.6727688787185355,
+        "recall-score": 0.3609467455621302,
+        "prec-score": 0.6354166666666666
     },
     "params": {
         "n_estimators": [
@@ -18,7 +18,7 @@
             40,
             50
         ],
-        "best_n_estimators": 1000,
-        "best_max_depth": null
+        "best_n_estimators": 200,
+        "best_max_depth": 20
     }
 }
