@@ -21,7 +21,7 @@ client.set_model_version_tag(
 # Add alias
 client.set_registered_model_alias(
     name=model_name,
-    alias="champion", # can use 'staging', 'production', 'latest', etc.
+    alias="candidate", # can use 'staging', 'production', 'latest', etc.
     version=reg.version
 )
-print(f"Alias 'champion' set to version {reg.version}")
+print(f"Alias 'candidate' set to version {reg.version}")

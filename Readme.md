@@ -26,3 +26,5 @@ Set Tag: client.set_model_version_tag(name="water_potability_rf", version=3, key
 
 - add from mlflow.tracking import MlflowClient, register model, tag and alias.
 - register_source.py for MLflow 2.x , artifact_path is mlflow.sklearn.log_model(name), model_name is mlflow.sklearn.log_model(registered_model_name)
+- Deprecated Flow **New  →  staging  →  production →  archived**
+- Flow **candidate  →  staging  →  champion  →  archived**
