@@ -1,0 +1,37 @@
+artifact_path: mlflow-artifacts:/1/models/m-506f3cf37e824db0b720d5eba20a4ac6/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.15.3
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.2
+model_id: m-506f3cf37e824db0b720d5eba20a4ac6
+model_size_bytes: 60618104
+model_uuid: m-506f3cf37e824db0b720d5eba20a4ac6
+prompts: null
+run_id: d73f9074e34741c9baf15df5f694e933
+signature:
+  inputs: '[{"type": "long", "name": "Unnamed: 0.1", "required": true}, {"type": "long",
+    "name": "Unnamed: 0", "required": true}, {"type": "double", "name": "ph", "required":
+    true}, {"type": "double", "name": "Hardness", "required": true}, {"type": "double",
+    "name": "Solids", "required": true}, {"type": "double", "name": "Chloramines",
+    "required": true}, {"type": "double", "name": "Sulfate", "required": true}, {"type":
+    "double", "name": "Conductivity", "required": true}, {"type": "double", "name":
+    "Organic_carbon", "required": true}, {"type": "double", "name": "Trihalomethanes",
+    "required": true}, {"type": "double", "name": "Turbidity", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-24 03:23:03.017338'

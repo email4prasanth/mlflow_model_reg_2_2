@@ -133,7 +133,7 @@ def main():
         n_estimators = params["model_building"]["n_estimators"]
         train_processed_data_path = r"./data/processed/train_processed_data.csv" # path
         train_processed_data = pd.read_csv(train_processed_data_path)
-        x_train = train_processed_data.drop(columns=["Potability"],axis=1)
+        x_train = train_processed_data.drop(columns=["Potability"])
         y_train = train_processed_data["Potability"]
         
         with mlflow.start_run(run_name="RF_Tunning") as parent_run:
@@ -150,7 +150,7 @@ def main():
             store_model(model_best, model_path)
             test_model_data_path = r"./data/processed/test_processed_data.csv"
             test_model_data = pd.read_csv(test_model_data_path)
-            x_test = test_model_data.drop(columns=["Potability"],axis=1)
+            x_test = test_model_data.drop(columns=["Potability"])
             y_test = test_model_data["Potability"]
             y_pred = pickle.load(open(model_path, "rb")).predict(x_test)
 
@@ -173,7 +173,8 @@ def main():
             # Store model
             mlflow.sklearn.log_model(
                 sk_model= model_best,
-                name="random_forest_model",
+                name="random_forest_model", # artifact_path
+                registered_model_name="water_potaility_rf", # ← register as "BestModel"
                 skops_trusted_types=["sklearn.tree._tree.Tree"],
                 signature=sig
             )

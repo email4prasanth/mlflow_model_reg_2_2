@@ -3,4 +3,4 @@ data_collection:
 
 model_building:
   n_estimators: [200, 1000]
-  max_depth: [null, 20, 30, 40, 50]
+  max_depth: [null, 20, 10, 40, 50]
