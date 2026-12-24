@@ -1,0 +1,6 @@
+data_collection:
+  test_size: 0.4
+
+model_building:
+  n_estimators: [200, 1000]
+  max_depth: [null, 20, 30, 40, 50]
